@@ -1,0 +1,10 @@
+name: rights_manager
+version: 1.04
+title: Rights Manager
+desc: Image consents and licences in bulk - for whole featured collections, for people recognised by the Faces plugin and for everyone in a collection; rights status of every resource
+author: Jacek Kowalczyk
+config_url: /plugins/rights_manager/pages/setup.php
+default_priority: 999
+icon: shield-check
+category: System
+disable_group_select: 1
