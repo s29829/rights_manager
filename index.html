@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rights Manager – free ResourceSpace 11 plugin</title>
+<meta name="description" content="Image consents and licences in bulk, with a rights status for every resource - and limits for downloads and sharing.">
+<link rel="canonical" href="https://s29829.github.io/rights_manager/">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Rights Manager – free ResourceSpace 11 plugin">
+<meta property="og:description" content="Image consents and licences in bulk, with a rights status for every resource - and limits for downloads and sharing.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://s29829.github.io/rights_manager/">
+<meta property="og:site_name" content="ResourceSpace plugins">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Rights Manager", "alternateName": "Rights Manager plugin for ResourceSpace", "description": "Rights Manager assigns image consents and licences to whole featured collections, to people recognised by the Faces plugin and to everyone in a collection - also for resources added later. It works with ResourceSpace's own Consent Manager and License Manager and shows which resources are complete, expiring or blocked.", "url": "https://s29829.github.io/rights_manager/", "applicationCategory": "BusinessApplication", "applicationSubCategory": "ResourceSpace plugin", "operatingSystem": "Linux, Windows (ResourceSpace 11, PHP 8)", "featureList": ["Whole collections", "People", "Different consents per session", "Rules, not single actions", "Rights status", "Downloads and sharing", "Rights in the file name", "Check and name faces", "Withdraw a consent", "Reports", "Validity in bulk", "Panel on the resource page"], "downloadUrl": "https://github.com/s29829/rights_manager/releases/download/v1.04/rights_manager-1.04.zip", "softwareRequirements": "ResourceSpace 11, ResourceSpace plugins Consent Manager and License Manager, ResourceSpace plugin Faces for the people functions (optional)", "isAccessibleForFree": true, "license": "https://polyformproject.org/licenses/noncommercial/1.0.0/", "codeRepository": "https://github.com/s29829/rights_manager", "author": {"@type": "Person", "name": "Jacek Kowalczyk"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "softwareVersion": "1.04", "datePublished": "2026-12-10"}</script>
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=202612102344">
+</head>
+<body style="--accent: #b45309">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="../resourcespace-plugins/"><span class="brand-mark" aria-hidden="true"></span>ResourceSpace plugins</a>
+    <nav class="tabs" aria-label="Plugins">
+      <a class="tab" href="../custom-css/" style="--tab-accent: #2563eb" title="Custom CSS"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.5 3.5a2.1 2.1 0 0 1 3 3L12 16l-3-3z"/><path d="M9 13c-2.5 0-4 1.5-4 4 0 1.5-1 2.5-2 3 4 1 9 0 9-4"/></svg><span>Custom CSS</span></a>
+      <a class="tab" href="../plugin_manager/" style="--tab-accent: #7c3aed" title="Plugin Manager"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg><span>Plugin Manager</span></a>
+      <a class="tab" href="../permission_group_manager/" style="--tab-accent: #0d9488" title="Permission Group Manager"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.2c2.9.2 5 2.4 5 5.8"/></svg><span>Permissions</span></a>
+      <a class="tab" href="../collection_access_manager/" style="--tab-accent: #d97706" title="Collection Access Manager"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4.6l2 2.5h8.4A1.5 1.5 0 0 1 21 9v9.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5z"/><path d="M8.5 13.5l2.5 2.5 4.5-4.5"/></svg><span>Collection Access</span></a>
+      <a class="tab" href="../security_guard/" style="--tab-accent: #dc2626" title="Security Guard"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Security Guard</span></a>
+      <a class="tab" href="../system_monitor/" style="--tab-accent: #0d9488" title="System Monitor"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16"/><path d="M7 15l4-5 3 3 5-6"/></svg><span>System Monitor</span></a>
+      <a class="tab" href="../rights_manager/" style="--tab-accent: #b45309" title="Rights Manager" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 14l2 2 4-4.5"/></svg><span>Rights Manager</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+<div class="wrap hero-grid">
+  <div>
+    <div class="badge-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 14l2 2 4-4.5"/></svg></div>
+    <div class="eyebrow">ResourceSpace 11 plugin</div>
+    <h1>Rights Manager</h1>
+    <p class="lead">Image consents and licences in bulk, with a rights status for every resource - and limits for downloads and sharing.</p>
+    <p>Rights Manager assigns image consents and licences to whole featured collections, to people recognised by the Faces plugin and to everyone in a collection - also for resources added later. It works with ResourceSpace&#x27;s own Consent Manager and License Manager and shows which resources are complete, expiring or blocked.</p>
+  </div>
+  <aside class="download-card" aria-label="Download">
+    <div class="label">Latest release</div>
+    <div class="version">v<span data-repo="s29829/rights_manager" data-field="version">1.04</span></div>
+    <div class="meta" data-repo="s29829/rights_manager" data-field="meta">Released 10 Dec 2026</div>
+    <a class="btn btn-primary" href="https://github.com/s29829/rights_manager/releases/download/v1.04/rights_manager-1.04.zip" data-repo="s29829/rights_manager" data-field="url"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg> Download .zip</a>
+    <div class="links">
+      <a href="https://github.com/s29829/rights_manager/releases/tag/v1.04" data-repo="s29829/rights_manager" data-field="notes">Release notes</a>
+      <a href="https://github.com/s29829/rights_manager">Source on GitHub</a>
+      <a href="https://github.com/s29829/rights_manager/releases">All releases</a>
+    </div>
+  </aside>
+</div>
+</section>
+<section class="section" id="features">
+<div class="wrap">
+  <h2>Features</h2>
+  <div class="grid">
+      <div class="card feature"><h3>Whole collections</h3><p>One licence or one consent for everyone covers a featured collection with all sub-collections. A preview shows how many resources are affected.</p></div>
+      <div class="card feature"><h3>People</h3><p>Tick people recognised by the Faces plugin and give each of them a consent in one step.</p></div>
+      <div class="card feature"><h3>Different consents per session</h3><p>The same person can agree to different things at different sessions: assign a consent to a person in a collection, starting from the collection, the person or selected faces. The closest consent counts.</p></div>
+      <div class="card feature"><h3>Rules, not single actions</h3><p>New resources follow the rules of their collection. Removing a rule takes away only its own links and can be undone.</p></div>
+      <div class="card feature"><h3>Rights status</h3><p>Cleared, expiring, incomplete, blocked, not checked or not required - for every resource, with the reason, and coverage per collection.</p></div>
+      <div class="card feature"><h3>Downloads and sharing</h3><p>Warn or block when the rights to a resource are missing, expired or withdrawn - also in external shares. Collections are downloaded without blocked resources.</p></div>
+      <div class="card feature"><h3>Rights in the file name</h3><p>Add the last day of use, the people in the picture and the licence holder to the names of downloaded files, with your own pattern and a live example.</p></div>
+      <div class="card feature"><h3>Check and name faces</h3><p>Confirm face matches, find the same unknown person in other pictures and name all faces together. Rename a person, or write a nickname or other metadata into all pictures of this person.</p></div>
+      <div class="card feature"><h3>Withdraw a consent</h3><p>One click blocks every resource with a person who withdrew, also where a consent for everyone covers the collection.</p></div>
+      <div class="card feature"><h3>Reports</h3><p>CSV reports of resources, people and records, and a regular summary for the people who look after rights.</p></div>
+      <div class="card feature"><h3>Validity in bulk</h3><p>All consents and licences in one list; change the end date of many records at once.</p></div>
+      <div class="card feature"><h3>Panel on the resource page</h3><p>The status for everybody who is signed in; faces, names and consents only for people who may edit the resource or manage rights.</p></div>
+  </div>
+</div>
+</section>
+<section class="section" id="install">
+<div class="wrap">
+  <h2>Installation</h2>
+  <div class="install">
+    <div class="card">
+      <h3>In ResourceSpace</h3>
+      <ol>
+<li><strong>Download</strong> the .zip above.</li>
+<li>In ResourceSpace open <a href="../plugin_manager/">Plugin Manager</a> &gt; <strong>Upload a plugin</strong> and upload the file.</li>
+<li><strong>Activate</strong> Rights Manager in the list of installed plugins, then open its <strong>Options</strong>.</li>
+      </ol>
+      <p class="hint">Updating: upload the new .zip and choose <strong>Overwrite</strong>. Settings and data are kept in the filestore, outside the plugin folder.</p>
+    </div>
+    <div class="card">
+      <h3>On the server (command line)</h3>
+      <div class="code-wrap"><pre class="code"><code><span class="c"># download and unpack – &lt;RS_ROOT&gt; is your ResourceSpace folder</span>
+cd /tmp
+curl -fLO https://github.com/s29829/rights_manager/releases/download/v<span data-repo="s29829/rights_manager" data-field="version">1.04</span>/rights_manager-<span data-repo="s29829/rights_manager" data-field="version">1.04</span>.zip
+<span class="c"># only when updating – the plugin data stays in the filestore</span>
+sudo rm -rf &lt;RS_ROOT&gt;/plugins/rights_manager
+sudo unzip -q rights_manager-<span data-repo="s29829/rights_manager" data-field="version">1.04</span>.zip -d &lt;RS_ROOT&gt;/plugins/
+sudo chown -R www-data:www-data &lt;RS_ROOT&gt;/plugins/rights_manager</code></pre></div>
+      <p class="hint"><code>www-data</code> is the user that runs PHP (Apache on the RHEL family: <code>apache</code>). Then activate the plugin in System &gt; Plugins. With git: <code>git clone https://github.com/s29829/rights_manager &lt;RS_ROOT&gt;/plugins/rights_manager</code></p>
+    </div>
+  </div>
+</div>
+</section>
+<section class="section" id="more">
+<div class="wrap two">
+  <div class="card">
+    <h2>Requirements</h2>
+    <ul class="req"><li>ResourceSpace 11</li><li>ResourceSpace plugins Consent Manager and License Manager</li><li>ResourceSpace plugin Faces for the people functions (optional)</li></ul>
+    
+  </div>
+  <div class="card">
+    <h2>Documentation</h2>
+    <ul class="linklist">
+      <li><a href="https://github.com/s29829/rights_manager/blob/HEAD/README.md">Documentation (English)</a></li>
+      <li><a href="https://github.com/s29829/rights_manager/blob/HEAD/README.pl.md">Dokumentacja (polski)</a></li>
+      <li><a href="https://github.com/s29829/rights_manager/blob/HEAD/CHANGELOG.md">Changelog</a></li>
+      <li><a href="https://github.com/s29829/rights_manager/blob/HEAD/LICENSE">License</a> · <a href="https://github.com/s29829/rights_manager/blob/HEAD/LICENSE-COMMERCIAL.md">Commercial use</a></li>
+      <li><a href="https://github.com/s29829/rights_manager/issues">Report a problem</a></li>
+    </ul>
+  </div>
+</div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>License:</strong> PolyForm Noncommercial 1.0.0 – free for private and noncommercial use. Commercial use requires the author&#x27;s written permission (see LICENSE-COMMERCIAL.md in each plugin).</p>
+    <p>Independent plugins by Jacek Kowalczyk. Not affiliated with or endorsed by the ResourceSpace project or Montala Ltd. ResourceSpace is open source software licensed under the BSD licence.</p>
+    <p class="muted">Site generated 2026-12-10. Download buttons always point to the latest release on GitHub.</p>
+  </div>
+</footer>
+<script src="assets/site.js?v=202612102344" defer></script>
+</body>
+</html>
